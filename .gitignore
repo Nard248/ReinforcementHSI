@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.DS_Store
+runs/
+models/
+*.zip
+*.pt
+*.pth
+*.ckpt

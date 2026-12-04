@@ -1,0 +1,16 @@
+runs/rl_course ppo s0: return 0.114 capture 0.515 pairwise 0.254
+runs/rl_course ppo s1: return 0.103 capture 0.559 pairwise 0.255
+runs/rl_course ppo s2: return 0.102 capture 0.554 pairwise 0.240
+runs/rl_course sac s0: return 0.072 capture 0.537 pairwise 0.220
+runs/rl_course sac s1: return 0.086 capture 0.603 pairwise 0.297
+runs/rl_course sac s2: return 0.070 capture 0.563 pairwise 0.218
+runs/rl_course td3 s0: return 0.062 capture 0.564 pairwise 0.416
+runs/rl_course td3 s1: return 0.063 capture 0.538 pairwise 0.437
+runs/rl_course td3 s2: return 0.041 capture 0.497 pairwise 0.510
+baseline random_nostop s-1: return 0.033 capture 0.431 pairwise 0.480
+          runs         agent  n_seeds         return  final_capture      n_measured  mean_pairwise         n_cells centre_min_dist centre_hit_frac
+runs/rl_course           ppo        3 0.107 +- 0.006 0.542 +- 0.024 13.525 +- 0.507 0.250 +- 0.008 12.532 +- 0.161  0.151 +- 0.021  0.204 +- 0.035
+runs/rl_course           sac        3 0.076 +- 0.009 0.568 +- 0.033 14.298 +- 0.743 0.245 +- 0.045 10.152 +- 1.067  0.134 +- 0.013  0.195 +- 0.051
+runs/rl_course           td3        3 0.055 +- 0.013 0.533 +- 0.034  4.997 +- 0.549 0.454 +- 0.049  4.215 +- 0.580  0.160 +- 0.020  0.121 +- 0.017
+      baseline random_nostop        1 0.033 +- 0.000 0.431 +- 0.000 11.830 +- 0.000 0.480 +- 0.000 11.635 +- 0.000    inf +- 0.000  0.130 +- 0.000
+runs/rl_course/measurement_spread_test_id.csv

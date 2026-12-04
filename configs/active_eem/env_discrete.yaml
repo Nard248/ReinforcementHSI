@@ -1,0 +1,3 @@
+# Discrete action space: 8 LED lines x 31 LCTF bands (248 cells + STOP).
+env:
+  profile: led_lctf_8x31

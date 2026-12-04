@@ -1,0 +1,19 @@
+runs/rl_course ppo s0: return 0.040 capture 0.353 pairwise 0.273
+runs/rl_course ppo s1: return 0.050 capture 0.412 pairwise 0.264
+runs/rl_course ppo s2: return 0.056 capture 0.433 pairwise 0.244
+runs/rl_course sac s0: return 0.011 capture 0.326 pairwise 0.252
+runs/rl_course sac s1: return 0.006 capture 0.381 pairwise 0.309
+runs/rl_course sac s2: return 0.015 capture 0.391 pairwise 0.222
+runs/rl_course td3 s0: return -0.001 capture 0.305 pairwise 0.462
+runs/rl_course td3 s1: return -0.001 capture 0.266 pairwise 0.460
+runs/rl_course td3 s2: return -0.013 capture 0.258 pairwise 0.515
+runs/rl_course_sweep/sac_tent-1 sac s0: return 0.034 capture 0.411 pairwise 0.163
+runs/rl_course_sweep/sac_tent-1 sac s1: return 0.035 capture 0.456 pairwise 0.199
+baseline random_nostop s-1: return 0.012 capture 0.418 pairwise 0.477
+                           runs         agent  n_seeds          return  final_capture      n_measured  mean_pairwise         n_cells centre_min_dist centre_hit_frac
+                 runs/rl_course           ppo        3  0.049 +- 0.008 0.399 +- 0.042 13.470 +- 0.761 0.261 +- 0.015 12.755 +- 0.537  0.263 +- 0.026  0.130 +- 0.024
+                 runs/rl_course           sac        3  0.011 +- 0.004 0.366 +- 0.035 14.465 +- 0.439 0.261 +- 0.044 10.482 +- 0.978  0.304 +- 0.011  0.034 +- 0.002
+                 runs/rl_course           td3        3 -0.005 +- 0.007 0.276 +- 0.025  5.535 +- 0.874 0.479 +- 0.031  4.680 +- 0.912  0.353 +- 0.015  0.006 +- 0.005
+runs/rl_course_sweep/sac_tent-1           sac        2  0.034 +- 0.001 0.433 +- 0.032 14.450 +- 0.092 0.181 +- 0.026 12.070 +- 0.764  0.282 +- 0.028  0.073 +- 0.004
+                       baseline random_nostop        1  0.012 +- 0.000 0.418 +- 0.000 11.900 +- 0.000 0.477 +- 0.000 11.685 +- 0.000    inf +- 0.000  0.068 +- 0.000
+runs/rl_course/measurement_spread_ood.csv

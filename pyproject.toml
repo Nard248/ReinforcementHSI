@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0,<81", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "active-eem"
+version = "1.0.0"
+description = "Gymnasium environment and Stable-Baselines3 experiments for choosing (excitation, emission) measurements on a simulated fluorescence sample"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Narek Meloyan"}]
+dependencies = [
+    "stable-baselines3>=2.9",
+    "gymnasium>=1.0",
+    "torch>=2.2",
+    "numpy",
+    "scipy",
+    "pandas",
+    "matplotlib",
+    "PyYAML",
+    "tensorboard",
+    "setuptools<81",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

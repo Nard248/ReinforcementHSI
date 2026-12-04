@@ -1,0 +1,28 @@
+{
+  "algo": "td3",
+  "steps": 300000,
+  "seed": 2,
+  "n_envs": 16,
+  "device": "cpu",
+  "eval_every": 10000,
+  "eval_episodes": 64,
+  "gradient_steps": null,
+  "hparams": {
+    "net_arch": [
+      256,
+      256
+    ],
+    "gamma": 0.99,
+    "learning_rate": 0.0003,
+    "buffer_size": 1000000,
+    "learning_starts": 10000,
+    "batch_size": 256,
+    "tau": 0.005,
+    "train_freq": 1,
+    "gradient_steps": "n_envs (update-to-data ratio 1)",
+    "policy_delay": 2,
+    "action_noise_sigma": 0.1,
+    "target_policy_noise": 0.2,
+    "target_noise_clip": 0.5
+  }
+}

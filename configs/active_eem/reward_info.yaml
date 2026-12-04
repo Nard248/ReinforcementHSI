@@ -1,0 +1,12 @@
+# Target: where the information lies (info_map). Discovery reward = GT information of newly measured cells.
+env:
+  reward:
+    target: info_map
+    w_discovery_info: 1.0
+    w_discovery_centre: 0.0
+    w_report_info: 1.0
+    w_report_centre: 0.0
+    w_cost_per_s: 0.0025
+    w_step: 0.0
+    shaping: potential
+    capture_k: 5

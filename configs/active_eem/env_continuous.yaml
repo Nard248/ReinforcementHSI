@@ -1,0 +1,3 @@
+# Continuous action space: tunable source, (ex, em, stop) actions.
+env:
+  profile: tunable_continuous

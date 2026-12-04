@@ -1,0 +1,29 @@
+# Shared defaults for every active_eem run. Compose with env_*, model_*, reward_* files, e.g.
+#   config: [base, env_discrete, model_settf, reward_info]
+# `name` is set by the run-plan (job name) or defaults to the first file's stem.
+out_dir: runs/active_eem
+device: auto            # auto -> cuda > mps > cpu (override with ACTIVE_EEM_DEVICE or --device)
+env:
+  batch_size: 1024
+  t_max: 32
+  budget_s_range: [2.0, 120.0]
+  n_max_range: [4, 32]
+train:
+  algo: ppo
+  total_env_steps: 2000000
+  rollout_len: 32
+  lr: 0.0003
+  gamma: 1.0
+  gae_lambda: 0.95
+  clip: 0.2
+  epochs: 4
+  minibatch: 1024
+  ent_coef: 0.01
+  vf_coef: 0.5
+  aux_report_coef: 1.0
+  max_grad_norm: 0.5
+  eval_every: 10
+  ckpt_every: 10
+  seed: 0
+eval_suites: [val_id]
+eval_episodes: 400
