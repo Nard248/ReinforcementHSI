@@ -1,6 +1,6 @@
 # ReinforcementHSI
 
-Author: Narek Meloyan. Reinforcement Learning course, Fall 2026, American University of Armenia (instructor Davit Ghazaryan).
+Author: Narek Meloyan. Reinforcement Learning course, Fall 2026, American University of Armenia.
 
 A fluorescence sample is measured with a tunable light source and filter. Each measurement is one (excitation, emission) wavelength pair and costs time. An agent has a time budget and has to decide which pairs to measure and when to stop, so that the few measurements it makes capture the most information about the sample. The sample comes from a simulator (a batched PyTorch re-implementation of the SpectralForge physical model). The code provides this task as a Gymnasium environment and trains PPO, SAC and TD3 from Stable-Baselines3 on it (300 000 steps, seeds 0, 1, 2). Trained agents are evaluated on four test sets and compared with random measurement. The report is in [docs/](docs/) (`docs/final_report.pdf`).
 
