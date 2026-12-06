@@ -28,6 +28,7 @@ tests/                  pytest tests (environment, training flags, measurement s
 results/                saved results of the report runs (progress.csv, TensorBoard events, eval CSVs)
   rl_course/            9 default runs, eval_models.csv, spread/
   rl_course_sweep/      hyperparameter study runs and their eval_models.csv
+notebooks/              walkthrough notebook (agent_walkthrough.ipynb) and its README
 figures/                report figures (PNG)
 docs/                   final report
 ```
@@ -41,6 +42,7 @@ python3.11 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 pip install -e .
+pip install jupyterlab      # optional, only to run the notebook
 ```
 
 `requirements.txt` pins the versions used for the report. Training and evaluation run on the CPU. No dataset is needed.
@@ -102,6 +104,10 @@ python scripts/make_env_figures.py --models-dir models/rl_course_sb3 --out figur
 ```
 
 The release contains the default runs only. The hyperparameter-study runs are in `results/rl_course_sweep/` as logs and evaluation CSVs; their model files were not kept.
+
+## Walkthrough notebook
+
+`notebooks/agent_walkthrough.ipynb` runs one episode step by step, compares the agents with a random policy and evaluates all models on 64 test scenes. It needs the downloaded models. See [notebooks/README.md](notebooks/README.md).
 
 ## TensorBoard
 
